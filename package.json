@@ -1,0 +1,1 @@
+{"description":"One Word Monday — a single word that sums up Monday.","license":"MIT","main":"main.ts","name":"one-word-monday-01","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
